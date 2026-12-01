@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رائد الزهراني | السيرة الذاتية</title>
+<meta name="description" content="رائد الزهراني، طالب دبلوم برمجة وعلوم حاسب في جامعة أم القرى، مصمم ومطور واجهات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f8f7;--card:#fff;--text:#172026;--muted:#5b6770;--line:#e2eae5;
+  --primary:#006c35;--primary-dark:#0d4f2d;--soft:#e8f4ed;--accent:#c8a96b;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1713;--card:#16211b;--text:#e8efea;--muted:#9aa9a0;--line:#26352c;--primary:#3fb27a;--primary-dark:#1f7a4d;--soft:#1b2c22;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1713;--card:#16211b;--text:#e8efea;--muted:#9aa9a0;--line:#26352c;--primary:#3fb27a;--primary-dark:#1f7a4d;--soft:#1b2c22;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Tajawal",system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.85}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 0}
+h2{font-size:1.7rem;font-weight:800;margin:0 0 22px;color:var(--primary-dark)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:var(--text)}}
+:root[data-theme="dark"] h2{color:var(--text)}
+h3{margin:0 0 6px;font-size:1.1rem;font-weight:800}
+p{margin:0}
+.muted{color:var(--muted)}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:21}
+.bar{display:flex;align-items:center;gap:16px;min-height:66px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1.2rem}
+nav{margin-inline-start:auto;display:flex;gap:4px}
+nav a{padding:6px 14px;border-radius:999px;font-weight:500;color:var(--muted)}
+nav a:hover,nav a.on{background:var(--soft);color:var(--primary)}
+.menu{display:none;margin-inline-start:auto;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;color:var(--text);font-size:1.3rem;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{padding-top:48px}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.25;margin:0 0 16px;font-weight:800;letter-spacing:-.01em}
+.hero .sub{font-size:clamp(1.2rem,2.6vw,1.6rem);font-weight:700;color:var(--primary);margin-bottom:14px}
+.hero .lead{font-size:1.1rem;color:var(--muted);max-width:56ch;margin-bottom:24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:700;border:1px solid var(--primary);background:var(--primary);color:#fff;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{background:var(--primary-dark)}
+.btn.alt{background:transparent;color:var(--primary)}
+.btn.alt:hover{background:var(--soft)}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 22px;border-top:4px solid var(--primary)}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts dt,.facts span:first-child{color:var(--muted)}
+.facts b{font-weight:700;text-align:left}
+.rise{animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+.about ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.about li{border-inline-start:3px solid var(--accent);padding-inline-start:14px}
+
+/* experience */
+.steps{display:grid;gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:150px 1fr;gap:18px}
+.step time{color:var(--primary);font-weight:800}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.lvl{font-size:.85rem;font-weight:700;color:var(--primary);background:var(--soft);padding:2px 12px;border-radius:999px}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.proj{display:flex;flex-direction:column;gap:10px}
+.tag{align-self:flex-start;font-size:.85rem;font-weight:700;color:var(--primary);background:var(--soft);padding:2px 12px;border-radius:999px}
+.proj ul{margin:4px 0 0;padding-inline-start:20px;color:var(--muted)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:820px;margin:0 auto}
+.cc{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+a.cc:hover{border-color:var(--primary)}
+.cc .ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--soft);color:var(--primary);display:grid;place-items:center}
+.cc svg{width:20px;height:20px}
+.cc small{display:block;color:var(--muted);font-size:.85rem;line-height:1.4}
+.cc b{display:block;font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+label{display:block;font-weight:700;margin:0 0 6px}
+input,textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+textarea{resize:vertical}
+
+footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0;text-align:center;color:var(--muted);font-size:.95rem}
+
+@media (max-width:860px){
+  .hero-grid,.about,.contact,.skills,.projects{grid-template-columns:1fr}
+  .step{grid-template-columns:1fr;gap:4px}
+  .menu{display:block}
+  nav{display:none;position:absolute;inset-inline:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column;padding:10px 20px}
+  nav.open{display:flex}
+}
+@media (prefers-reduced-motion:reduce){.rise{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><span class="avatar" aria-hidden="true">ر</span>رائد الزهراني</a>
+    <button class="menu" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#about">نبذة عني</a>
+      <a href="#experience">الخبرات</a>
+      <a href="#skills">المهارات</a>
+      <a href="#projects">المشاريع</a>
+      
+      <a href="#contact">التواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="rise">
+        <h1>مرحبا أنا رائد الزهراني</h1>
+        <p class="sub">نحو مستقبل رقمي يجمع بين التقنية والابتكار</p>
+        <p class="lead">متخصص في البرمجة وعلوم الحاسب، مهتم بتطوير البرمجيات والتحول الرقمي وإدارة المشاريع التقنية وأسعى إلى تحويل الأفكار إلى حلول رقمية مبتكرة تحقق قيمة حقيقية.</p>
+        
+      </div>
+      <dl class="facts rise" style="margin:0">
+        <div><b style="color:var(--primary)">البطاقة التعريفية</b></div>
+        <div><span>التخصص</span><b>برمجة وعلوم الحاسب</b></div>
+        <div><span>الجامعة</span><b>جامعة أم القرى</b></div>
+        <div><span>المجال المهني</span><b>تقنية المعلومات</b></div>
+        <div><span>اللغات</span><b>العربية والإنجليزية</b></div>
+        <div><span>الاهتمامات</span><b>البرمجة والتحول الرقمي وإدارة المشاريع</b></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>نبذة عني</h2>
+      <div class="about">
+        <p class="muted">متخصص في البرمجة وعلوم الحاسب مهتم بتطوير البرمجيات وتصميم المواقع الإلكترونية والتحول الرقمي. أسعى إلى توظيف مهاراتي التقنية والإدارية في ابتكار حلول رقمية فعّالة والمساهمة في تطوير الأنظمة وتحسين تجربة المستخدم مع الحرص على التعلم المستمر ومواكبة التقنيات الحديثة.</p>
+        <ul>
+          <li><h3>التطوير والابتكار</h3><span class="muted">تطوير حلول تقنية تواكب احتياجات المستخدمين ومتطلبات الأعمال.</span></li>
+          <li><h3>إدارة المشاريع</h3><span class="muted">التخطيط والتنظيم والعمل الجماعي لتحقيق الأهداف بكفاءة.</span></li>
+          <li><h3>الجودة والاحترافية</h3><span class="muted">الاهتمام بالتفاصيل وتقديم أعمال تقنية تجمع بين الأداء والتصميم المتميز.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>الخبرات</h2>
+      <div class="steps">
+        <article class="step">
+          <time>الخبرة المهنية</time>
+          <div>
+            <h3>التحول الرقمي | إمارة منطقة مكة المكرمة</h3>
+            <p class="muted">المساهمة في مشاريع التحول الرقمي وتحليل البيانات، وإعداد التقارير وتطوير الحلول التقنية.</p>
+          </div>
+        </article>
+        <article class="step">
+          <time>التعليم الأكاديمي</time>
+          <div>
+            <h3>برمجة وعلوم الحاسب | جامعة أم القرى</h3>
+            <p class="muted">تطوير البرمجيات وتطبيقات الويب وتحليل الأنظمة وتصميم وإدارة قواعد البيانات.</p>
+          </div>
+        </article>
+        <article class="step">
+          <time>إدارة المشاريع</time>
+          <div>
+            <h3>قيادة فريق مشروع التخرج</h3>
+            <p class="muted">قيادة وإدارة فريق تطوير نظام إدارة مفقودات ضيوف الرحمن وتخطيط المهام ومتابعة تنفيذ المشروع.</p>
+          </div>
+        </article>
+        <article class="step">
+          <time>الخبرات التقنية</time>
+          <div>
+            <h3>تصميم وتطوير المواقع الإلكترونية</h3>
+            <p class="muted">تصميم واجهات مستخدم احترافية وتطوير مواقع إلكترونية متجاوبة وربطها بقواعد البيانات.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>المهارات</h2>
+      <div class="skills">
+        <div class="box">
+          <h3>01 | البرمجة وتطوير الويب</h3>
+          <div class="row"><span>HTML &amp; CSS</span></div>
+          <div class="row"><span>JavaScript</span></div>
+          <div class="row"><span>PHP</span></div>
+          <div class="row"><span>Java</span></div>
+          <div class="row"><span>Responsive Design</span></div>
+        </div>
+        <div class="box">
+          <h3>02 | قواعد البيانات وتحليل الأنظمة</h3>
+          <div class="row"><span>SQL</span></div>
+          <div class="row"><span>MySQL</span></div>
+          <div class="row"><span>تصميم قواعد البيانات</span></div>
+          <div class="row"><span>تحليل متطلبات الأنظمة</span></div>
+          <div class="row"><span>ERD &amp; UML</span></div>
+        </div>
+        <div class="box">
+          <h3>03 | تصميم واجهات المستخدم</h3>
+          <div class="row"><span>UI/UX Design</span></div>
+          <div class="row"><span>Figma</span></div>
+          <div class="row"><span>Wireframing</span></div>
+          <div class="row"><span>Prototyping</span></div>
+        </div>
+        <div class="box">
+          <h3>04 | التحول الرقمي</h3>
+          <div class="row"><span>تحليل وتنظيم البيانات</span></div>
+          <div class="row"><span>تطوير الحلول الرقمية</span></div>
+          <div class="row"><span>إعداد التقارير</span></div>
+          <div class="row"><span>تحسين الإجراءات الرقمية</span></div>
+        </div>
+        <div class="box">
+          <h3>05 | الأدوات والتقنيات</h3>
+          <div class="row"><span>GitHub</span></div>
+          <div class="row"><span>Obsidian</span></div>
+          <div class="row"><span>Visual Studio Code</span></div>
+          <div class="row"><span>Microsoft Office</span></div>
+        </div>
+        <div class="box">
+          <h3>06 | المهارات القيادية والمهنية</h3>
+          <div class="row"><span>القيادة وإدارة المشاريع</span></div>
+          <div class="row"><span>التخطيط والتنظيم</span></div>
+          <div class="row"><span>التفكير التحليلي</span></div>
+          <div class="row"><span>حل المشكلات</span></div>
+          <div class="row"><span>التواصل والعمل الجماعي</span></div>
+          <div class="row"><span>إدارة الوقت</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>المشاريع</h2>
+      <div class="projects">
+        <article class="box proj">
+          <span class="tag">واجهة مستخدم</span>
+          <h3>نظام إدارة مفقودات</h3>
+          <p class="muted">واجهات موقع لتسجيل المفقودات والبحث عنها ومتابعتها.</p>
+          <ul><li>صفحات رئيسية ولوحة إدارية مبسطة</li><li>مسارات واضحة للمستخدم</li></ul>
+        </article>
+        <article class="box proj">
+          <span class="tag">موقع تعريفي</span>
+          <h3>موقع سيرة ذاتية</h3>
+          <p class="muted">موقع شخصي بطابع رسمي يعرض المهارات والمشاريع ووسائل التواصل.</p>
+          <ul><li>مستوحى من هوية المواقع الحكومية</li><li>يدعم الجوال والاتجاه العربي</li></ul>
+        </article>
+        <article class="box proj">
+          <span class="tag">لوحة معلومات</span>
+          <h3>لوحة تحكم للخدمات</h3>
+          <p class="muted">نموذج لوحة تعرض المؤشرات والبطاقات الإحصائية وسجل النشاط.</p>
+          <ul><li>إبراز المعلومات المهمة أولاً</li><li>بطاقات ومخططات مبسطة</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section id="contact">
+    <div class="wrap">
+      <h2 style="text-align:center">التواصل</h2>
+      <p class="muted" style="margin:-10px 0 18px;text-align:center">يسعدني التواصل بشأن الفرص الوظيفية والمشاريع التقنية والتعاون المهني.</p>
+      <div class="contact">
+        <a class="cc" href="mailto:ra20ed60@gmail.com">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span><small>البريد الإلكتروني</small><b dir="ltr">ra20ed60@gmail.com</b></span>
+        </a>
+        <a class="cc" href="tel:+966543220628">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+          <span><small>رقم الجوال</small><b dir="ltr">0543220628</b></span>
+        </a>
+        <div class="cc">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span><small>الموقع</small><b>مكة المكرمة المملكة العربية السعودية</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 رائد الزهراني | جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+  var nav = document.getElementById('nav'), menu = document.querySelector('.menu');
+  menu.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open);
+  });
+  nav.addEventListener('click', function(){ nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); });
+
+  var links = document.querySelectorAll('nav a'), secs = document.querySelectorAll('main section[id]');
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  secs.forEach(function(s){ io.observe(s); });
+</script>
+</body>
+</html>
